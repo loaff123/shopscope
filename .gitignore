@@ -1,0 +1,8 @@
+*.xlsx
+*.tsv
+*.csv
+!examples/products.csv
+!examples/sales.csv
+node_modules/
+.DS_Store
+Thumbs.db

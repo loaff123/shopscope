@@ -1,0 +1,13 @@
+sku,product,category,on_hand,reorder_at,target
+FF-01,Dune stoneware mug,Tableware,4,8,24
+FF-02,Arc desk lamp,Home,2,5,12
+FF-03,Fold notebook,Stationery,16,10,30
+FF-04,Market tote,Accessories,0,6,20
+FF-05,Ridge bottle,Accessories,21,8,36
+FF-06,Loop vase,Home,8,5,16
+FF-07,Oak serving board,Tableware,5,6,18
+FF-08,Studio pencil set,Stationery,22,10,24
+FF-09,Taper candle,Home,14,10,30
+FF-10,Linen tea towel,Tableware,26,12,36
+FF-11,Grid planner,Stationery,18,9,24
+FF-12,Waxed pouch,Accessories,12,6,20
